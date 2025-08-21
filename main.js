@@ -150,7 +150,7 @@ function fillEntry() {
             <img src="./Images/headshot-${imgInd}.jpg" alt="${form["first"].value}">
         </div>
         <div class="name">${form["first"].value} ${form["last"].value} <span>(${form["age"].value})</span></div>
-        <div class="address">4505 Hogans Alley Dr <span class="city-state">${form["city"].value}, ${form["state"].value}</span></div>
+        <div class="address">${form["address"].value} <span class="city-state">${form["city"].value}, ${form["state"].value}</span></div>
         <div class="email">${form["email"].value}</div>
         <div class="phone-num">${form["number"].value}</div>
     `

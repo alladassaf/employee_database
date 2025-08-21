@@ -201,3 +201,32 @@ body {
 }
 
 
+
+@media screen and (min-width: 1250px) {
+    :root {
+        --gutter: 10vw;
+    }
+    
+    .container {
+        padding: 0;
+        margin: auto;
+        width: calc(100% - (var(--gutter) * 2));
+    }
+    
+    .info_list .img {
+        margin-bottom: 20px;
+        width: 50%;
+        aspect-ratio: 1 / 1;
+    }
+}
+
+@media screen and (max-width: 855px) {
+    .database_container {
+        grid-template-columns: 35% 1fr;
+
+    }
+    .hero_container .title {
+        font-size: 1.9rem;
+    }
+}
+
