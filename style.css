@@ -81,10 +81,16 @@ body {
     justify-content: space-between;
     align-items: center;
     border-radius: 5px;
+    cursor: pointer;
 }
 
 .employee .name {
     font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.employee span {
+    cursor: pointer;
 }
 
 .database_container .info_list {
