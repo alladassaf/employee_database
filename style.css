@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gutter: 2vw;
+}
+
+body {
+    min-height: 100vh;
+}
+
+
+.container {
+    padding: var(--gutter);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.hero_container {
+    flex: 0 0 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero_container .title {
+    font-size: 2.8rem;
+}
+
+.hero_container .add {
+    padding: 0.9rem 1.5rem;
+    background-color: hsl(192, 100%, 50%);
+    border-radius: 10px;
+    border: 2px solid black;
+    user-select: none;
+    cursor: pointer;
+}
+
+.database_container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    grid-template-rows: 1fr;
+}
+
+.database_container .employee_list {
+    position: relative;
+    padding: 0 15px;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.database_container .employee_list::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 10px;
+    bottom: 10px;
+    width: 1px;
+    background-color: #ccc;
+}
+
+.employee_list > * {
+    flex: 0 0 50px;
+    width: 100%;
+    border: 1px solid black;
+}
+
+.employee {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.employee .name {
+    font-size: 1.1rem;
+}
+
+.database_container .info_list {
+    position: relative;
+    grid-row: 1 / 2;
+    grid-column: 2 / 3;
+}
+
+.info_list .person_details {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 1.8rem;
+}
+
+.info_list .img {
+    margin-bottom: 20px;
+    width: 70%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ccc;
+}
+
+.info_list .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: -130px center;
+}
+
+.add_employee_container {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    width: 400px;
+    height: max-content;
+    background-color: #fff;
+}
+
+.add_employee_container::backdrop {
+    background-color: hsla(0, 0, 0, 0.4);
+}
+
+.add_employee_container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.add_employee_container form {
+    position: relative;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 20px;
+}
+
+/* ERROR MSG */
+.add_employee_container form .errMsg{
+    padding: 5px 8px;
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translate(-50%);
+    width: max-content;
+    height: max-content;
+    background-color: hsl(0, 100%, 30%);
+    color: hsl(0, 100%, 70%);
+    border-radius: 10px;
+    font-size: .785rem;
+}
+/* ERROR MSG */
+
+
+.add_employee_container form input {
+    flex: 0 0 100%;
+    padding-left: 3px;
+    /* font-size: 1.02rem;
+    letter-spacing: 1.2px; */
+}
+
+.add_employee_container form input::placeholder {
+    font-size: 1.02rem;
+    letter-spacing: 1.2px;
+}
+
+.add_employee_container form > * {
+    height: 30px;
+}
+
+
+.add_employee_container form .half {
+    flex: 0 0 calc(50% - (20px / 2));
+}
+
+.add_employee_container form button {
+    border: none;
+    font-size: 1.08rem;
+    letter-spacing: 1.5px;
+}
+
+.add_employee_container form button.submit {
+    background-color: hsl(192, 100%, 50%);
+}
+
+.add_employee_container form button.exit {
+    background-color: #000;
+    color: #fff;
+}
+
+
